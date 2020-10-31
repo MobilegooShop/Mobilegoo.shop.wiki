@@ -1,0 +1,10 @@
+[Royal Pepper](https://royalpepper.in/Delhi/Peeragarhi) has some of the best quality Banquet services which are perfect for weddings, birthdays, reception and small functions. Based in Delhi, it is located in Rohini sector 3, sector 10, Wazirpur and Peeragarhi.
+It becomes quite difficult to arrange everything at home in today’s age of modern weddings. So if you’re looking for a perfect place to host your celebrations near Peeraghari, Royal Pepper Banquets is the one for you. They host different celebrations including weddings, birthday parties, anniversaries, walk-in interviews and many more. The long list of satisfied clients and reviews will make you fall in love with them. They are a group of professional trained people who work with utmost care and effort towards the priorities of  the client. Starting right from the decor to delicacies, every minute aspect would be looked after by their team of trained professionals bringing perfection to the occasion. Banquet multi-event hall allows you to host every other kind of occasion you wish with the spacious accommodation of 50-500 guests. They are completely budget friendly and affordable making them the best place to host your ceremonies. As a token of gratitude towards our clients they  offer the services of free valet parking to facilitate the arrival and departure of guests hassle free and comfortable. 
+[Banquets in Peeragarhi](https://royalpepper.in/Delhi/Peeragarhi) team of professionals work smartly to incorporate your dream occasion into reality by experimenting with eco-friendly and trendy fusions to enlighten the hearts and eyes altogether and thereby making everything go smooth in the way you always wanted it to be.
+Below are the details for the Banquet Halls in Rohini:
+Peeragarhi Royal Pepper Banquets 
+Peeragarhi The Maiden Crown Banquets.
+Address: E-1, Delhi - Rohtak Rd, near Peeragarhi metro, Peeragarhi, Udyog Nagar, industrial area, New Delhi 110041
+Address: B-1, Delhi - Rohtak Rd, near Peeragarhi metro, Peeragarhi, Udyog Nagar, industrial area, New Delhi 110041
+Phone:+918882500400
+Email:royalpepperbanquets@gmail.com
